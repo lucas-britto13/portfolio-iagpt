@@ -12,16 +12,21 @@
     <header>
         <nav>
             <h1>Meu Portfolio</h1>
+
             <ul>
-                <li><a href="#sobre">Sobre mim</a></li>
-                <li><a href="#tecnologias">Tecnologias</a></li>
-                <li><a href="">Projetos</a></li>
-                <li><a href="">Contatos</a></li>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="aprendizados.html">Aprendizados com IA</a></li>
+                <li><a href="projetos.html">Projetos</a></li>
             </ul>
+
+            <button type="button" id="botaoTema">
+                🌙 Modo escuro
+            </button>
         </nav>
     </header>
     <main>
         <section class="banner">
+            <img class="foto-perfil" src="img/perfil.png" alt="Foto de perfil">
             <h2>Olá, eu sou Lucas</h2>
             <p>Estou aprendendo desenvolvimento web e criando meu primeiro portfolio
             </p>
@@ -34,39 +39,39 @@
         </section>
         <section id="tecnologias">
             <h2>Tecnologias que estou aprendendo</h2>
+            <p id="tecnologiaSelecionada"></p>
             <div class="cards">
-                <article class="card">
+                <article onclick="mostrarTecnologia('HTML')" class="card">
+                    <img class="icone-tecnologia"
+                        src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg"
+                        alt="Ícone do HTML">
                     <h3>HTML</h3>
                     <p>Utilizando para estruturar o conteúdo das páginas</p>
                 </article>
-                <article class="card">
+
+                <article onclick="mostrarTecnologia('CSS')" class="card">
+                    <img class="icone-tecnologia"
+                        src="https://upload.wikimedia.org/wikipedia/commons/d/d5/CSS3_logo_and_wordmark.svg"
+                        alt="Ícone do CSS">
                     <h3>CSS</h3>
-                    <p>Utilizando para adicionar interatividade nas páginas</p>
+                    <p>Utilizando para estilizar as páginas</p>
                 </article>
-                <article class="card">
+
+                <article onclick="mostrarTecnologia('JavaScript')" class="card">
+                    <img class="icone-tecnologia"
+                        src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png"
+                        alt="Ícone do JavaScript">
                     <h3>JavaScript</h3>
                     <p>Utilizando para adicionar interatividade nas páginas</p>
                 </article>
-
             </div>
         </section>
-        <section id="Projetos">
-            <h2>Projetos</h2>
-
-            <article class="projeto">
-                <h3>Meu primeiro portfólio</h3>
-                <p>Projeto desenvolvido na primeira aula do curso, utilizando HTML, CSS e JavaScript</p>
-            </article>
-            <section id="contato">
-                <h2>Contato</h2>
-                <p>Linkedin: <a href="" target="_blank">Meu LinkedIn</a></p>
-            </section>
-        </section>
+       
     </main>
     <footer>Todos os direitos reservados</footer>
 
     <script src="script.js"></script>
-    
+
 </body>
 
 </html>
